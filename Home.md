@@ -27,7 +27,16 @@
 ![image](https://user-images.githubusercontent.com/105696051/177913141-2ac2da89-4f19-41fb-ae25-691073103223.png)
 ![image](https://user-images.githubusercontent.com/105696051/177913015-6f29e74c-47ef-4374-bd22-1322dbf33143.png)
 
+![image](https://user-images.githubusercontent.com/105671364/178037659-5fc42c5c-777e-4920-82a7-6c771e323284.png)
+
+![image](https://user-images.githubusercontent.com/105671364/178037717-1270a343-2546-4bd4-b665-705285d6643e.png)
+
+
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
+
+![image](https://user-images.githubusercontent.com/105671364/178038566-831dab86-a236-45a8-bee1-aa518d429371.png)
+
+![image](https://user-images.githubusercontent.com/105671364/178038628-2f12a9b5-6cb7-4fb7-a040-db95e2c3f1ed.png)
 
 ## 5. VIDEO 
 
