@@ -9,6 +9,8 @@
 
 ## 2. MARCO TEÓRICO 
 
+![image](https://user-images.githubusercontent.com/105681693/177909666-4a44d982-113c-4549-9323-58db12fc89b2.png)
+
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
@@ -20,3 +22,4 @@
 * Al implementar los circuitos equivalentes de Thévenin se puede medir corrientes o voltajes precisos.
 ## 7. BIBLIOGRAFÍA:
 * Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
+* https://www.canva.com/design/DAFFykZrvco/lOVFzWxfq4qr4z2t7ER2Ew/edit?layoutQuery=mapa+conceptual
