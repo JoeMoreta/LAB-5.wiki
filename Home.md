@@ -1,4 +1,4 @@
-# Informe Laboratorio
+# Informe Laboratorio 5
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
  
